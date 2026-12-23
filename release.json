@@ -1,0 +1,36 @@
+{
+  "version": "17.1.0",
+  "build": "9ee78fb87f4d44f09ebaf54f5b3c0888",
+  "files": [
+    {
+      "path": "index.html",
+      "size": 873763,
+      "sha256": "26a745eafb9b2cafbdda3b70a5b3b75c24447869eac7a041e6af8ebba1eac433"
+    },
+    {
+      "path": "manifest.webmanifest",
+      "size": 703,
+      "sha256": "1796b97ea6b89778d4b7899d395ba66c4623597cdc5c4c4be2a020d64b41774e"
+    },
+    {
+      "path": "icons/icon-192.png",
+      "size": 1757,
+      "sha256": "3ad74d87c7f35f7ebc8afe2836561c3ff4079cc03e356b1ce0dd4b2de5be63a0"
+    },
+    {
+      "path": "icons/icon-512.png",
+      "size": 4864,
+      "sha256": "3d14a17a8b5b468be05843377f8e1be0e1b0ab9886fa26d52730d45401b9aad5"
+    },
+    {
+      "path": "icons/maskable-512.png",
+      "size": 4864,
+      "sha256": "3d14a17a8b5b468be05843377f8e1be0e1b0ab9886fa26d52730d45401b9aad5"
+    },
+    {
+      "path": "icons/apple-touch-icon.png",
+      "size": 1637,
+      "sha256": "e82b3c729d1274708539a27b4cbee1072b2d0d6d9a65674030a1ba241b8c55ca"
+    }
+  ]
+}
